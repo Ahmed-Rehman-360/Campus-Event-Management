@@ -1,0 +1,20 @@
+# Campus Event Management System
+# Admin & President Panel
+
+RewriteEngine On
+Options -Indexes
+
+DirectoryIndex index.php login.php
+
+# Protect sensitive files
+<FilesMatch "^(config_app\.php|\.htaccess)$">
+    Require all denied
+</FilesMatch>
+
+# Block backend directory
+RewriteRule ^backend/ - [F,L]
+
+# Block PHP execution in uploads
+<FilesMatch "^uploads/.*\.(php|php3|php4|php5|phtml)$">
+    Require all denied
+</FilesMatch>

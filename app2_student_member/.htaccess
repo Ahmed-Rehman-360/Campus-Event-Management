@@ -1,0 +1,11 @@
+# app2_student_member/.htaccess
+
+RewriteEngine On
+
+# Optional: hide directory listing
+Options -Indexes
+
+# Optional: redirect all to index.php
+# RewriteCond %{REQUEST_FILENAME} !-f
+# RewriteCond %{REQUEST_FILENAME} !-d
+# RewriteRule ^ index.php [L]

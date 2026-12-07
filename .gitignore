@@ -1,0 +1,6 @@
+backend/uploads/*
+!backend/uploads/.gitkeep
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
