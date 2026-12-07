@@ -9,7 +9,7 @@ A PHP/MySQL web platform where university societies create and manage events, an
 
 ## Team
 - Ahmed Rehman - https://github.com/Ahmed-Rehman-360
-- Junaid Mehmood - https://github.com/JUNAID_USERNAME
+- Junaid Mehmood - https://github.com/Junaidcodecrafter
 
 ## Tech Stack
 PHP, MySQL, HTML, CSS, JavaScript
